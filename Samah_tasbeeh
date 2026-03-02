@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>صدقة جارية على روح سامح التهامي</title>
+
+<style>
+  body {
+    font-family: Arial;
+    text-align: center;
+    background: linear-gradient(to right, #1e3c72, #2a5298);
+    color: white;
+    margin: 0;
+    padding: 0;
+  }
+
+  img {
+    width: 220px;
+    border-radius: 20px;
+    margin: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+  }
+
+  #counter {
+    font-size: 60px;
+    margin: 20px;
+  }
+
+  button {
+    padding: 15px 30px;
+    font-size: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background-color: white;
+    color: #333;
+  }
+
+  button.reset {
+    background-color: red;
+    color: white;
+  }
+
+  p {
+    font-size: 18px;
+  }
+</style>
+</head>
+<body>
+
+<h1>📿 صدقة جارية على روح المرحوم / سامح التهامي</h1>
+
+<img src="samah.jpg" alt="سامح التهامي">
+
+<p>اللهم ارحمه واغفر له واجعل هذا في ميزان حسناته 🤍</p>
+
+<div id="counter">0</div>
+
+<button onclick="increment()">سبح</button>
+<button class="reset" onclick="resetCounter()">إعادة</button>
+
+<script>
+let count = localStorage.getItem("count") || 0;
+
+document.getElementById("counter").innerText = count;
+
+function increment() {
+  count++;
+  localStorage.setItem("count", count);
+  document.getElementById("counter").innerText = count;
+}
+
+function resetCounter() {
+  count = 0;
+  localStorage.setItem("count", count);
+  document.getElementById("counter").innerText = count;
+}
+</script>
+
+</body>
+</html>
